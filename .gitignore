@@ -1,0 +1,6 @@
+encoded/
+inputs/
+outputs/
+
+# all exes
+*.exe
